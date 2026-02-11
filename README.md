@@ -99,4 +99,3 @@ Este projeto foi estruturado para que a integração com o backend seja o mais s
 
 ---
 
-Desenvolvido com ❤️ por Antigravity.
